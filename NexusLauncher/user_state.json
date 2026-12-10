@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "exported_at_utc": "2026-10-30T20:51:42Z",
+  "exported_at_utc": "2026-12-10T12:44:56Z",
   "settings": {
     "github_repo_url": "https://github.com/GabigolDEVPY/games_repository.git",
     "github_repo_name": "games_repository",
@@ -12,7 +12,7 @@
     "start_with_windows": false,
     "save_sync_profiles_migrated": true,
     "pending_save_restore_game_ids": [],
-    "last_selected_game_id": 3
+    "last_selected_game_id": 1
   },
   "games": [
     {
@@ -64,8 +64,8 @@
       "name": "Borderlands 4",
       "executable_path": "C:/Games/Borderlands 4/FitGirl-Launcher.exe",
       "save_folder": "C:/Users/Gabriel/Documents/My Games/Borderlands 4",
-      "banner_path": "C:\\Users\\Gabriel\\Documents\\NexusLauncher\\cache\\images\\banner_borderlands 4_1285190.jpg",
-      "cover_path": "C:\\Users\\Gabriel\\Documents\\NexusLauncher\\cache\\images\\cover_borderlands 4_1285190.jpg",
+      "banner_path": "C:\\Users\\Gabriel\\Documents\\NexusLauncher\\cache\\images\\banner_borderlands 4_3.jpg",
+      "cover_path": "C:\\Users\\Gabriel\\Documents\\NexusLauncher\\cache\\images\\cover_borderlands 4_3.jpg",
       "icon_path": "",
       "description": "Borderlands 4 é um looter shooter caótico, com bilhões de armas, inimigos mortais e ação cooperativa de tirar o fôlego. Como um dos quatro novos caça-arcas bambambãs, sua missão é fugir de um planeta cheio de perigos.",
       "genre": "Ação, Aventura, RPG",
@@ -78,7 +78,7 @@
       "is_favorite": false,
       "category": "Uncategorized",
       "rawg_id": null,
-      "background_url": "C:\\Users\\Gabriel\\Documents\\NexusLauncher\\cache\\images\\banner_borderlands 4_1285190.jpg",
+      "background_url": "C:\\Users\\Gabriel\\Documents\\NexusLauncher\\cache\\images\\banner_borderlands 4_3.jpg",
       "added_at": "2026-09-17T22:13:05Z"
     },
     {
